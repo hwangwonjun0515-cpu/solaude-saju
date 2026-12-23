@@ -61,3 +61,13 @@ git diff --staged --stat
 1. `saju_router` 등록 줄을 Solaude의 `backend/main.py`에 추가
 2. 새로 쓴 라이브러리를 Solaude의 의존성 파일에 추가
 3. 사주 화면 주소를 `frontend/components/app-launcher.tsx`의 "사주풀이" `href`에 연결
+
+## 팀원
+
+| 브랜치 | 깃허브 아이디 | 담당 기능 |
+|---|---|---|
+| `zeus` | @hwangwonjun0515-cpu | 수비학 |
+| `jidol` | @ambrosio | 꿈 해몽 |
+| `mumu` | @dljm158-maker | 성격 유형 검사 |
+| `tidequus` | @tidequus | AI 타로 |
+| `dowadream` | @dowadream | AI 궁합 |
