@@ -1,0 +1,28 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 환경 변수 (API 키 등 비밀값)
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+build/
+*.log
+
+# 참고 자료 원본 (용량이 크고 저작권이 있는 책 PDF)
+vault/**/*.pdf
+
+# 에디터 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
